@@ -8,7 +8,7 @@
 
 <div align="center">
 <p align="center">
-💻 Software Developer | Full-Stack Web Development
+  Software Developer | Full-Stack Web Development
 </p>
 
 <p align="center">
@@ -32,6 +32,6 @@
 </p>
 
 <p align="center">
-<i>Building, learning and improving — one commit at a time. 🚀</i>
+<i>Building, learning and improving — one commit at a time.</i>
 </p>
 </div>
