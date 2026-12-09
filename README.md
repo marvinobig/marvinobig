@@ -3,12 +3,12 @@
 <h1 align="center">Hey there, I'm Marvin 👋</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=600&lines=PHP+%26+Laravel+Developer;Backend+Development+Enthusiast;Building+RESTful+APIs;Turning+Ideas+Into+Code" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=600&lines=Software+Developer;Backend+and+Frontend+Development+Enthusiast;Turning+Ideas+Into+Usable+Software" />
 </p>
 
 <div align="center">
 <p align="center">
-💻 Backend Developer | PHP & Laravel | Full-Stack Web Development
+💻 Software Developer | Full-Stack Web Development
 </p>
 
 <p align="center">
