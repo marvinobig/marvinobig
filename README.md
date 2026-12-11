@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 <p align="center">
