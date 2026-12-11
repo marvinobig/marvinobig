@@ -12,11 +12,11 @@
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=js,html,css,sass,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=js,html,css,tailwind" />
 </p>
 
 <p align="center">
